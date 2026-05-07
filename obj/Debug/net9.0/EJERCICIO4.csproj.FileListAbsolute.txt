@@ -82,8 +82,6 @@ Z:\AÑO2026\PROGRAMACION\EJERCICIO4\obj\Debug\net9.0\compressed\fg9rm532yu-2z0ns
 Z:\AÑO2026\PROGRAMACION\EJERCICIO4\obj\Debug\net9.0\compressed\5o6w5rv644-muycvpuwrr.gz
 Z:\AÑO2026\PROGRAMACION\EJERCICIO4\obj\Debug\net9.0\compressed\jwx0gn2qvx-87fc7y1x7t.gz
 Z:\AÑO2026\PROGRAMACION\EJERCICIO4\obj\Debug\net9.0\compressed\oki2il2dj9-mlv21k5csn.gz
-Z:\AÑO2026\PROGRAMACION\EJERCICIO4\obj\Debug\net9.0\compressed\b7d4vd33ng-h36vvgx58d.gz
-Z:\AÑO2026\PROGRAMACION\EJERCICIO4\obj\Debug\net9.0\compressed\s13cacrdc5-h36vvgx58d.gz
 Z:\AÑO2026\PROGRAMACION\EJERCICIO4\obj\Debug\net9.0\staticwebassets.build.json
 Z:\AÑO2026\PROGRAMACION\EJERCICIO4\obj\Debug\net9.0\staticwebassets.build.json.cache
 Z:\AÑO2026\PROGRAMACION\EJERCICIO4\obj\Debug\net9.0\staticwebassets.development.json
@@ -93,4 +91,6 @@ Z:\AÑO2026\PROGRAMACION\EJERCICIO4\obj\Debug\net9.0\refint\EJERCICIO4.dll
 Z:\AÑO2026\PROGRAMACION\EJERCICIO4\obj\Debug\net9.0\EJERCICIO4.pdb
 Z:\AÑO2026\PROGRAMACION\EJERCICIO4\obj\Debug\net9.0\EJERCICIO4.genruntimeconfig.cache
 Z:\AÑO2026\PROGRAMACION\EJERCICIO4\obj\Debug\net9.0\ref\EJERCICIO4.dll
-Z:\AÑO2026\PROGRAMACION\EJERCICIO4\obj\Debug\net9.0\compressed\tu2yo5ssyt-3amhrfon26.gz
+Z:\AÑO2026\PROGRAMACION\EJERCICIO4\obj\Debug\net9.0\compressed\tu2yo5ssyt-6dtoxcotj9.gz
+Z:\AÑO2026\PROGRAMACION\EJERCICIO4\obj\Debug\net9.0\compressed\b7d4vd33ng-9pw6045e57.gz
+Z:\AÑO2026\PROGRAMACION\EJERCICIO4\obj\Debug\net9.0\compressed\s13cacrdc5-9pw6045e57.gz
